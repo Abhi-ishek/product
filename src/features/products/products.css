@@ -1,0 +1,31 @@
+.products-grid{
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 20px;
+}
+
+.pcard{
+  display:flex;
+  flex-direction:column;
+  border-radius:14px;
+  overflow:hidden;
+  background:#fff;
+  box-shadow:0 6px 18px rgba(8,15,30,0.06);
+  transition:transform .18s ease, box-shadow .18s ease;
+}
+
+.pcard:hover{
+  transform:translateY(-6px);
+  box-shadow:0 10px 30px rgba(135, 135, 136, 0.09);
+}
+
+.pcard-image{ height:220px; display:flex; align-items:center; justify-content:center; background:#f7f7fb; padding:12px;}
+.pcard-image img{ max-height:200px; object-fit:contain; }
+
+.pcard-body{ padding:12px; flex:1; display:flex; flex-direction:column; justify-content:space-between;}
+.pcard-title{ font-size:14px; font-weight:600; margin:0 0 8px; line-height:1.2; color:#111;}
+.pcard-meta{ display:flex; justify-content:space-between; align-items:center; font-size:13px; color:#666;}
+
+.pcard-actions{ display:flex; gap:8px; padding:12px; border-top:1px solid #f0f0f0;}
+.pcard-btn{ flex:1; padding:8px 10px; border-radius:10px; border:1px solid #e6e6e6; background:#312f2f; cursor:pointer; font-weight:600;}
+.pcard-add{ background:linear-gradient(90deg,#0ea5a4,#0b7f7e); color:#fff; border:none;}
