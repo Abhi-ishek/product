@@ -4,7 +4,7 @@ import { useSelector, useDispatch } from 'react-redux';
 import { FiMenu, FiX, FiShoppingCart, FiUser, FiMoon, FiSun, FiChevronDown } from 'react-icons/fi';
 import { selectCartCount } from '../features/cart/cartSlice';
 import { setCategory, selectCategory, selectAllProducts } from '../features/products/productsSlice';
-import useDarkMode from './useDarkMode';
+import useDarkMode from './useDarkmode';
 
 export default function Navbar() {
   const dispatch = useDispatch();
@@ -109,7 +109,7 @@ export default function Navbar() {
 
       {/* Mobile menu */}
       {mobileOpen && (
-        <div className="md:hidden border-t dark:border-gray-700 bg-white dark:bg-gray-900">
+        <div className="md:hidden border-t dark:border-gray-100 bg-white dark:bg-gray-100">
           <div className="px-4 py-3 space-y-2">
             <Link to="/" onClick={() => setMobileOpen(false)} className="block px-2 py-2 rounded hover:bg-gray-100 dark:hover:bg-gray-800">Home</Link>
 
@@ -126,7 +126,7 @@ export default function Navbar() {
               </div>
             </div>
 
-            <Link to="/cart" onClick={() => setMobileOpen(false)} className="block px-2 py-2 rounded hover:bg-gray-100 dark:hover:bg-gray-800 flex items-center gap-2">
+            <Link to="/cart" onClick={() => setMobileOpen(false)} className="block px-2 py-2 rounded hover:bg-pink-100 dark:hover:bg-gray-800 flex items-center gap-2">
               <FiShoppingCart /> Cart
             </Link>
 
